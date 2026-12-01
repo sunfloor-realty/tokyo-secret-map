@@ -1,6 +1,6 @@
 TOKYO SECRET MAP — SUNFLOOR REALTY
 
-Community discoveries, neighborhood housing context, and SunFloor inquiries.
+Map-first community app, neighborhood housing context, and SunFloor inquiries.
 
 PUBLIC WEBSITE
 https://sunfloor-realty.github.io/tokyo-secret-map/
@@ -12,8 +12,14 @@ All 13 source photos reviewed. No personal contact sheets or raw photos publishe
 Original photos remain in the user's Desktop/Tokyo Secret Map folder.
 
 BRANDING
-Logo, Outfit typeface and brand palette drawn from the user's existing
-Desktop/Business/SunFloor/SunFloor-Realty website assets.
+Official gold sun-and-wave logo and original event cover downloaded from the
+public SunFloor Luma event assets. Brand references checked 1 December 2026:
+https://www.sunfloorrealty.com/
+https://www.instagram.com/sunfloorrealty/
+https://www.instagram.com/yudiuwada/ (linked from Sunfloor Linktree)
+https://luma.com/hfnrracn (Tokyo Secret Map — Vol. 01, November 19, 2026)
+Cormorant Garamond heading font matches the official website; Arial body text.
+Cream, charcoal and gold reflect the public social and event artwork.
 SunFloor assets remain the property of their respective owners.
 
 HOW IT WORKS
@@ -58,5 +64,6 @@ IMG_8165: Business card, no recommendations; excluded from publication.
 
 THIRD-PARTY LICENSES
 Leaflet: LEAFLET-LICENSE.txt
-Outfit: FONT-LICENSE.txt
+Cormorant Garamond: CORMORANT-LICENSE.txt
+Legacy unused Outfit font: FONT-LICENSE.txt
 OpenStreetMap attribution is displayed on the map.
