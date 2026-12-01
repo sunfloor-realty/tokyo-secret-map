@@ -27,7 +27,8 @@ Open index.html, or serve this directory with any static website host.
 No API key or paid Google Maps account is required.
 Map background requires internet and comes from OpenStreetMap.
 Google Maps links require internet. Favorites are saved in the visitor's browser.
-Inquiry buttons open an email draft; the visitor chooses whether to send it.
+Inquiry buttons open an email draft to info@sunfloorrealty.com with
+alicia@sunfloorrealty.com in CC; the visitor chooses whether to send it.
 No analytics, server-side lead collection or attendee contact details are included.
 
 EDITING
