@@ -9,7 +9,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.6381,
       "lng": 139.7282,
-      "description": "A garden-and-tea escape suggested on two guest maps. Make time for a slow walk among the garden paths.",
+      "description": "Garden paths and a quiet tea break.",
       "photos": [
         "8153",
         "8157"
@@ -26,7 +26,7 @@ window.SECRET_MAP = {
       "category": "Outdoors",
       "lat": 35.6825,
       "lng": 139.6445,
-      "description": "A guest’s wonderfully local pick: a fishing pond beside Wadabori Park. The handwritten address is Omiya 2-22-3.",
+      "description": "A local fishing pond beside Wadabori Park.",
       "photos": [
         "8153"
       ],
@@ -42,7 +42,7 @@ window.SECRET_MAP = {
       "category": "After dark",
       "lat": 35.6598,
       "lng": 139.6688,
-      "description": "A music-bar recommendation from the event, written as Kitazawa 2-9-23.",
+      "description": "A guest-loved music bar in Shimokitazawa.",
       "photos": [
         "8153"
       ],
@@ -58,7 +58,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.6653,
       "lng": 139.73,
-      "description": "A guest-marked destination for a wander through Roppongi’s shops, design spaces and surrounding greenery.",
+      "description": "Shops, design and greenery in Roppongi.",
       "photos": [
         "8153"
       ],
@@ -74,7 +74,7 @@ window.SECRET_MAP = {
       "category": "Coffee & food",
       "lat": 35.7023,
       "lng": 139.7985,
-      "description": "One half of a guest’s east-Tokyo coffee pairing. The roastery is in Honjo, close to the Sumida River.",
+      "description": "A Honjo coffee roastery near the Sumida River.",
       "photos": [
         "8153"
       ],
@@ -90,7 +90,7 @@ window.SECRET_MAP = {
       "category": "Coffee & food",
       "lat": 35.6982,
       "lng": 139.8051,
-      "description": "Pair this guest-recommended Ryogoku coffee stop with a neighborhood walk and the nearby LEAVES recommendation.",
+      "description": "Ryogoku coffee to pair with a neighborhood walk.",
       "photos": [
         "8153"
       ],
@@ -106,7 +106,7 @@ window.SECRET_MAP = {
       "category": "After dark",
       "lat": 35.6855,
       "lng": 139.6907,
-      "description": "A guest’s skyline-bar recommendation at Park Hyatt Tokyo. A special-occasion way to see the city light up.",
+      "description": "Skyline drinks at Park Hyatt Tokyo.",
       "photos": [
         "8154"
       ],
@@ -122,7 +122,7 @@ window.SECRET_MAP = {
       "category": "Coffee & food",
       "lat": 35.6604,
       "lng": 139.7017,
-      "description": "The handwritten recommendation near Miyashita Park points to this lamb-barbecue and hotpot restaurant in Shibuya.",
+      "description": "Lamb barbecue and hotpot near Miyashita Park.",
       "photos": [
         "8155"
       ],
@@ -138,7 +138,7 @@ window.SECRET_MAP = {
       "category": "Coffee & food",
       "lat": 35.7117,
       "lng": 139.5937,
-      "description": "A sweet-potato café tucked into a residential neighborhood. A guest specifically named the Zenpukuji branch.",
+      "description": "A sweet-potato café in residential Zenpukuji.",
       "photos": [
         "8156"
       ],
@@ -154,7 +154,7 @@ window.SECRET_MAP = {
       "category": "Neighborhood walks",
       "lat": 35.7015,
       "lng": 139.7393,
-      "description": "The guest changed a crossed-out venue name to Kagurazaka. Explore the neighborhood rather than a guessed business.",
+      "description": "A neighborhood pick for wandering, rather than a specific venue.",
       "photos": [
         "8156"
       ],
@@ -170,7 +170,7 @@ window.SECRET_MAP = {
       "category": "Neighborhood walks",
       "lat": 35.702,
       "lng": 139.746,
-      "description": "A riverside extension to the Kagurazaka suggestion, written as “Kanda riv”.",
+      "description": "A riverside walk near Kagurazaka and Iidabashi.",
       "photos": [
         "8156"
       ],
@@ -186,7 +186,7 @@ window.SECRET_MAP = {
       "category": "Outdoors",
       "lat": 35.7435,
       "lng": 139.6504,
-      "description": "The guest’s Nerima bath-and-garden escape. A restful counterpoint to the city-center recommendations.",
+      "description": "A bath-and-garden escape in Nerima.",
       "photos": [
         "8156"
       ],
@@ -202,7 +202,7 @@ window.SECRET_MAP = {
       "category": "After dark",
       "lat": 35.6596,
       "lng": 139.695,
-      "description": "Written simply as a hidden-gem “beer place.” This is the Dogenzaka bar in the back streets of Shibuya.",
+      "description": "Craft beer in Shibuya’s back streets.",
       "photos": [
         "8157"
       ],
@@ -218,7 +218,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.712,
       "lng": 139.726,
-      "description": "A garden-and-culture suggestion written as “Chinzan-so.” Check the hotel’s current garden visiting arrangements.",
+      "description": "Hotel gardens for a quiet escape.",
       "photos": [
         "8157"
       ],
@@ -234,7 +234,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.6622,
       "lng": 139.7171,
-      "description": "A guest’s secret-date suggestion: art and a garden in Minami-Aoyama.",
+      "description": "Art and a garden for a date in Minami-Aoyama.",
       "photos": [
         "8158"
       ],
@@ -250,7 +250,7 @@ window.SECRET_MAP = {
       "category": "After dark",
       "lat": 35.6577,
       "lng": 139.699,
-      "description": "A guest marked Mark City under “After dark.” The note names the complex, without a specific bar or restaurant.",
+      "description": "An after-dark pick; no specific venue was named.",
       "photos": [
         "8158"
       ],
@@ -266,7 +266,7 @@ window.SECRET_MAP = {
       "category": "Outdoors",
       "lat": 35.6731,
       "lng": 139.6791,
-      "description": "A practical neighborhood recommendation for an active Tokyo life. Check facility access and booking requirements.",
+      "description": "A local stop for an active Tokyo life.",
       "photos": [
         "8159"
       ],
@@ -282,7 +282,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.7088,
       "lng": 139.7199,
-      "description": "A guest’s Waseda literary discovery. Browse the university’s visiting information before planning a stop.",
+      "description": "A literary discovery at Waseda.",
       "photos": [
         "8159"
       ],
@@ -298,7 +298,7 @@ window.SECRET_MAP = {
       "category": "After dark",
       "lat": 35.6474,
       "lng": 139.7075,
-      "description": "A guest’s hidden-bar pick. The official location is Ebisu, within Shibuya ward.",
+      "description": "A hidden-bar pick in Ebisu, Shibuya ward.",
       "photos": [
         "8160"
       ],
@@ -314,7 +314,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.335,
       "lng": 139.5512,
-      "description": "A temple-and-garden day-trip recommendation from the event, outside Tokyo’s 23 wards.",
+      "description": "A temple-and-garden day trip to Kita-Kamakura.",
       "photos": [
         "8160"
       ],
@@ -330,7 +330,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.6609,
       "lng": 139.4137,
-      "description": "A guest’s temple recommendation in western Tokyo. Allow a separate trip from the central-city stops.",
+      "description": "A temple outing in western Tokyo.",
       "photos": [
         "8160"
       ],
@@ -346,7 +346,7 @@ window.SECRET_MAP = {
       "category": "Coffee & food",
       "lat": 35.6472,
       "lng": 139.7119,
-      "description": "A special dinner suggestion from the guest’s “secret dates” list: the Ebisu yakiniku restaurant.",
+      "description": "An Ebisu yakiniku pick for a special dinner.",
       "photos": [
         "8160"
       ],
@@ -362,7 +362,7 @@ window.SECRET_MAP = {
       "category": "Coffee & food",
       "lat": 35.658,
       "lng": 139.7078,
-      "description": "The guest wrote “Recoco Record Cafe.” Listen to records over a drink at the Shibuya branch.",
+      "description": "Records and drinks at the Shibuya branch.",
       "photos": [
         "8160"
       ],
@@ -378,7 +378,7 @@ window.SECRET_MAP = {
       "category": "Outdoors",
       "lat": 35.304,
       "lng": 139.523,
-      "description": "A coastal onsen recommendation in Kamakura. Keep this as a day-trip possibility beyond the Tokyo map core.",
+      "description": "A coastal onsen escape in Kamakura.",
       "photos": [
         "8160"
       ],
@@ -394,7 +394,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.6852,
       "lng": 139.71,
-      "description": "One guest’s first suggestion: a generous green pause between Shinjuku and Sendagaya.",
+      "description": "A green pause between Shinjuku and Sendagaya.",
       "photos": [
         "8161"
       ],
@@ -410,7 +410,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.6764,
       "lng": 139.6993,
-      "description": "The guest’s second suggestion, written as “Meiji Shrine.” A forested walk in the heart of the city.",
+      "description": "A forested shrine walk in the heart of Tokyo.",
       "photos": [
         "8161"
       ],
@@ -426,7 +426,7 @@ window.SECRET_MAP = {
       "category": "Gardens & culture",
       "lat": 35.631,
       "lng": 139.7131,
-      "description": "The guest wrote “Meguro Gajoen ?”. Kept as a tentative recommendation rather than a confirmed venue visit.",
+      "description": "A tentative guest pick near Meguro Gajoen.",
       "photos": [
         "8161"
       ],
@@ -442,7 +442,7 @@ window.SECRET_MAP = {
       "category": "Neighborhood walks",
       "lat": 35.6485,
       "lng": 139.6834,
-      "description": "A creative-space discovery written as “Rainbow Soko – Ikejiri.” The operator lists the location in Higashiyama, Meguro.",
+      "description": "Creative spaces in Ikejiri-Ohashi.",
       "photos": [
         "8162"
       ],
@@ -458,7 +458,7 @@ window.SECRET_MAP = {
       "category": "Outdoors",
       "lat": 35.784,
       "lng": 139.739,
-      "description": "The sheet marks a spot in Kita and appears to mention an Arakawa “island.” Explore the riverside area, with the exact spot still unresolved.",
+      "description": "An approximate riverside pick; the exact spot is unclear.",
       "photos": [
         "8162"
       ],
@@ -510,7 +510,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/minato-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 310300,
+          "2LDK": 498200,
+          "3LDK": 613700,
+          "ワンルーム": 183300
+        },
+        "older": {
+          "1LDK": 288700,
+          "2LDK": 468500,
+          "3LDK": 575800,
+          "ワンルーム": 169900
+        }
+      }
     },
     {
       "name": "Shibuya",
@@ -523,7 +539,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/shibuya-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 277200,
+          "2LDK": 396500,
+          "3LDK": 485100,
+          "ワンルーム": 163300
+        },
+        "older": {
+          "1LDK": 253600,
+          "2LDK": 363600,
+          "3LDK": 442900,
+          "ワンルーム": 148800
+        }
+      }
     },
     {
       "name": "Shinjuku",
@@ -536,7 +568,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/shinjuku-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 243600,
+          "2LDK": 354600,
+          "3LDK": 427900,
+          "ワンルーム": 147400
+        },
+        "older": {
+          "1LDK": 223500,
+          "2LDK": 327900,
+          "3LDK": 394800,
+          "ワンルーム": 134200
+        }
+      }
     },
     {
       "name": "Bunkyo",
@@ -549,7 +597,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/bunkyo-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 217800,
+          "2LDK": 281400,
+          "3LDK": 415400,
+          "ワンルーム": 140200
+        },
+        "older": {
+          "1LDK": 202800,
+          "2LDK": 261800,
+          "3LDK": 391300,
+          "ワンルーム": 130300
+        }
+      }
     },
     {
       "name": "Meguro",
@@ -562,7 +626,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/meguro-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 249500,
+          "2LDK": 349800,
+          "3LDK": 454700,
+          "ワンルーム": 149800
+        },
+        "older": {
+          "1LDK": 237300,
+          "2LDK": 333600,
+          "3LDK": 434700,
+          "ワンルーム": 141800
+        }
+      }
     },
     {
       "name": "Setagaya",
@@ -575,7 +655,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/setagaya-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 211000,
+          "2LDK": 284100,
+          "3LDK": 343700,
+          "ワンルーム": 127800
+        },
+        "older": {
+          "1LDK": 200200,
+          "2LDK": 270400,
+          "3LDK": 327200,
+          "ワンルーム": 120300
+        }
+      }
     },
     {
       "name": "Sumida",
@@ -588,7 +684,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/sumida-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 193100,
+          "2LDK": 258300,
+          "3LDK": 324800,
+          "ワンルーム": 120000
+        },
+        "older": {
+          "1LDK": 181200,
+          "2LDK": 243000,
+          "3LDK": 306300,
+          "ワンルーム": 111800
+        }
+      }
     },
     {
       "name": "Suginami",
@@ -601,7 +713,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/suginami-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 181200,
+          "2LDK": 245400,
+          "3LDK": 294700,
+          "ワンルーム": 111800
+        },
+        "older": {
+          "1LDK": 171300,
+          "2LDK": 233100,
+          "3LDK": 280100,
+          "ワンルーム": 104700
+        }
+      }
     },
     {
       "name": "Kita",
@@ -614,7 +742,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/kita-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 181900,
+          "2LDK": 243600,
+          "3LDK": 301400,
+          "ワンルーム": 113000
+        },
+        "older": {
+          "1LDK": 171600,
+          "2LDK": 230500,
+          "3LDK": 285800,
+          "ワンルーム": 105600
+        }
+      }
     },
     {
       "name": "Nerima",
@@ -627,7 +771,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/nerima-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 175900,
+          "2LDK": 224200,
+          "3LDK": 252900,
+          "ワンルーム": 97100
+        },
+        "older": {
+          "1LDK": 166600,
+          "2LDK": 212700,
+          "3LDK": 239400,
+          "ワンルーム": 90300
+        }
+      }
     },
     {
       "name": "Chiyoda",
@@ -640,7 +800,23 @@ window.SECRET_MAP = {
       "rentPeriod": "Q3 2026 · reported rental contracts",
       "buySource": "https://wagaya-kessan.jp/soba",
       "rentSource": "https://www.reins.or.jp/pdf/trend/sc/sc_202607-09.pdf",
-      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods."
+      "method": "Ward-level figures, not street-level prices. Sales: Wagaya Kessan aggregation of MLIT contract data. Rent: REINS quarterly report (mansion-type apartments), verified against the original table. Different samples and periods.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/chiyoda-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 258900,
+          "2LDK": 394900,
+          "3LDK": 645200,
+          "ワンルーム": 162500
+        },
+        "older": {
+          "1LDK": 240400,
+          "2LDK": 369400,
+          "3LDK": 612700,
+          "ワンルーム": 151000
+        }
+      }
     },
     {
       "name": "Hino",
@@ -653,7 +829,23 @@ window.SECRET_MAP = {
       "rentPeriod": "LIFULL HOME’S · checked 1 Dec 2026",
       "buySource": "https://sumnara.jp/market/tokyo/hino",
       "rentSource": "https://www.homes.co.jp/chintai/tokyo/hino-city/price/",
-      "method": "Sales: Sumnara’s aggregation of MLIT transaction data. Rent: HOME’S model for properties within 10 minutes of a station; excludes management and parking. Not comparable to ward statistics."
+      "method": "Sales: Sumnara’s aggregation of MLIT transaction data. Rent: HOME’S model for properties within 10 minutes of a station; excludes management and parking. Not comparable to ward statistics.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/hino-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 118300,
+          "2LDK": 153500,
+          "3LDK": 169500,
+          "ワンルーム": 83400
+        },
+        "older": {
+          "1LDK": 110200,
+          "2LDK": 143400,
+          "3LDK": 157700,
+          "ワンルーム": 77400
+        }
+      }
     },
     {
       "name": "Kamakura",
@@ -666,7 +858,23 @@ window.SECRET_MAP = {
       "rentPeriod": "LIFULL HOME’S · checked 1 Dec 2026",
       "buySource": "https://www.homes.co.jp/mansion/chuko/kanagawa/kamakura-city/",
       "rentSource": "https://www.homes.co.jp/chintai/kanagawa/kamakura-city/price/",
-      "method": "Sales: HOME’S aggregation of listings over the preceding three months, standardized to 70 m². Rent: station-walk model excluding management and parking. Asking levels, not achieved prices."
+      "method": "Sales: HOME’S aggregation of listings over the preceding three months, standardized to 70 m². Rent: station-walk model excluding management and parking. Asking levels, not achieved prices.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/kanagawa/kamakura-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 148500,
+          "2LDK": 207700,
+          "3LDK": 174800,
+          "ワンルーム": 83100
+        },
+        "older": {
+          "1LDK": 142000,
+          "2LDK": 199700,
+          "3LDK": 165400,
+          "ワンルーム": 78400
+        }
+      }
     },
     {
       "name": "Nishitokyo",
@@ -679,7 +887,23 @@ window.SECRET_MAP = {
       "rentPeriod": "LIFULL HOME’S · checked 1 Dec 2026",
       "buySource": "https://sumnara.jp/market/tokyo/nishitokyo",
       "rentSource": "https://www.homes.co.jp/chintai/tokyo/nishitokyo-city/price/",
-      "method": "Sales: Sumnara’s aggregation of MLIT transactions. Rent: HOME’S station-walk model excluding management and parking. Included for the unresolved Fujimachi note; no venue pin inferred."
+      "method": "Sales: Sumnara’s aggregation of MLIT transactions. Rent: HOME’S station-walk model excluding management and parking. Included for the unresolved Fujimachi note; no venue pin inferred.",
+      "rentGuide": {
+        "source": "https://www.homes.co.jp/chintai/tokyo/nishitokyo-city/price/",
+        "checked": "1 Dec 2026",
+        "newer": {
+          "1LDK": 143000,
+          "2LDK": 155600,
+          "3LDK": 180700,
+          "ワンルーム": 77500
+        },
+        "older": {
+          "1LDK": 134800,
+          "2LDK": 145800,
+          "3LDK": 169400,
+          "ワンルーム": 71300
+        }
+      }
     }
   ]
 };

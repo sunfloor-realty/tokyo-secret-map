@@ -39,14 +39,17 @@ Appearance: style.css
 Keep the files together. GitHub Pages should publish main / root.
 
 PRICE METHODOLOGY
-Ward sales: Wagaya Kessan aggregation of MLIT resale condo contracts, properties
-at least 40 square meters, Q3 2025–Q2 2026, median yen/square meter.
-Ward rents: REINS Q3 2026 report, page 1, mansion-type apartments, mean monthly
-yen/square meter. Original PDF checked directly.
-City statistics use separately labeled Sumnara transaction aggregates or
-LIFULL HOME'S asking-price/rental-model statistics. Do not compare unlike measures
-as if they describe equivalent homes. Figures are context, not valuations.
-Research date: 1 December 2026.
+Rental table: LIFULL HOME'S age-filtered rental models, apartment buildings
+(マンション), station walk within 10 minutes, unrestricted floor area.
+Source filters: 0–5 years (houseage range value 2.5), 15–20 years (17.5).
+Studio = 1R; 1/2/3 bedrooms = 1LDK/2LDK/3LDK.
+Observed models collected 1 December 2026 for all 14 areas, original yen values
+stored in data.js rentGuide; UI rounds to nearest 5,000 yen. Not listings or
+matched-property age comparisons. Fees, parking and move-in costs excluded.
+Different samples and floor areas mean 3LDK need not exceed 2LDK in the model.
+No invented age premiums or floor-area multipliers are applied.
+Sales: existing ward/city measures and source links retained in the buy/sell view.
+Legacy rent/m2 fields retained in data.js but are no longer displayed.
 
 SOURCE COVERAGE
 IMG_8153: Happo-en, Musashinoen, POOR COW, Tokyo Midtown, LEAVES, Single O.
